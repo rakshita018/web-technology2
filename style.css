@@ -1,0 +1,103 @@
+/* ===== GLOBAL ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0d152e, #1f2c4d);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* ===== FORM CONTAINER ===== */
+.form-container {
+  width: 420px;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  animation: fadeUp 1.3s ease;
+}
+
+.form-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #4da3ff;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-size: 15px;
+  color: #d0d0d0;
+}
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  border: none;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+}
+
+input:focus, select:focus {
+  outline: 2px solid #4da3ff;
+}
+
+/* ===== BUTTON ===== */
+button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  background: #4da3ff;
+  color: #000;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #7cc0ff;
+}
+
+/* ===== SUCCESS CARD ===== */
+.success-card {
+  width: 450px;
+  padding: 30px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 20px;
+  backdrop-filter: blur(20px);
+  color: #fff;
+  animation: fadeUp 1.3s ease;
+}
+
+.success-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #7cc0ff;
+}
+
+.info-box {
+  background: rgba(255,255,255,0.08);
+  padding: 12px;
+  border-radius: 10px;
+  margin: 10px 0;
+  border-left: 4px solid #4da3ff;
+}
+
+/* ===== ANIMATION ===== */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
